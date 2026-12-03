@@ -1,9 +1,5 @@
-# KodeReview (Archived)
+# KodeReview
 
-> Status: **Archived** — 2026-07-31. Pengembangan dihentikan karena fitur "live preview
-> ala Android Studio" (kompilasi Kotlin/Compose di perangkat) tidak dapat berjalan stabil
-> di Android. Repo dipertahankan apa adanya agar tidak terbuang sia-sia; sebagian besar
-> kode editor/analyzer/parser masih layak dipakai ulang di proyek lain.
 
 Android app untuk **mereview kode Kotlin & Jetpack Compose** langsung di HP:
 editor dengan syntax highlighting, analisis statis 7 rules, panel diagnostik, file
